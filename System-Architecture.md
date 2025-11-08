@@ -11,3 +11,17 @@ A --> E[Llama 3 API]
 A --> F[AsyncStorage]
 A --> G[Expo Notifications]
 A --> H[User Interface / Screens]
+```
+## Directory Snapshot
+app/
+├── _layout.tsx
+├── index.tsx
+├── (auth)/
+├── (main)/
+├── contexts/
+├── services/
+├── hooks/
+├── types/
+├── constants/
+├── utils/
+└── assets/
